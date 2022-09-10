@@ -6,6 +6,7 @@ Eu como administrador
 ## Features implementadas
 ### Backend
 Desenvolvedor: Maycon Fabio
+
 Rota para receber os relatórios `GET /cclasses/reports`. Relatórios com as questões do tipo likert scale e suas respostas.
 Ainda há a necessidade de melhoria nas queries, muito provavelmente há formas de melhorá-las.
 
