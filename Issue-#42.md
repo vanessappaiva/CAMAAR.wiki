@@ -8,7 +8,7 @@ Eu como administrador
 Desenvolvedor: Maycon Fabio (200059742)
 
 Rota para receber os relatórios `GET /cclasses/reports`. Relatórios com as questões do tipo likert scale e suas respostas.
-Ainda há a necessidade de melhoria nas queries, muito provavelmente há formas de melhorá-las.
+Ainda há a necessidade de melhoria nas queries, muito provavelmente há formas de melhorá-las. Os **testes em rspec** também foram feitos.
 
 Requisição:
 `GET /cclasses/reports?semester=2021.2`
@@ -54,5 +54,5 @@ Para isso ele usa o componente `BarChart` que recebe um `datasets`. A prop `data
 }
 ```
 
-Ainda precisa de melhorias, precisamos indicar a pergunta que cada barra corresponde, assim como a turma.
+Ainda precisa de melhorias, precisamos indicar a pergunta que cada barra corresponde, assim como a turma. Os testes BDD feitos na sprint 1 para o front ainda não estão implementados, estão escritos, mas não funcionam ainda.
 
